@@ -18,7 +18,7 @@ Banner → Displays promotional image
 ProductCard → Shows product image, name, price, and cart button
 
 ## 📁 Project Structure
-
+```
 src/
 ├── components/
 │ ├── Header.jsx
@@ -28,7 +28,7 @@ src/
 │ └── productsData.js
 ├── App.jsx
 ├── App.css
-
+```
 ## ⚙️ Technologies Used
 
 - React JS
